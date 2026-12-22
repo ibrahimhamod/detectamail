@@ -9,8 +9,8 @@ An advanced AI-powered tool to detect phishing emails with 95%+ accuracy. Analyz
 ## ✨ Features
 
 - ⚡ **Instant Analysis** - Get comprehensive results in seconds
-- 🎯 **95%+ Accuracy** - Advanced AI threat detection powered by Google Gemini 2.0
-- 🔒 **100% Private** - Zero data retention, fully GDPR/CCPA compliant
+- 🎯 **95%+ Accuracy** - Advanced AI threat detection powered by Google Gemini 3 Flash
+- **Clear Privacy** - Emails are not saved by Detectamail
 - 📊 **Smart Threat Scoring** - Clear risk levels: Critical, High, Medium, Low, Safe
 - 🛡️ **Security Insights** - Learn how attackers operate and how to protect yourself
 - 📱 **Mobile Friendly** - Works seamlessly on any device
@@ -23,7 +23,7 @@ An advanced AI-powered tool to detect phishing emails with 95%+ accuracy. Analyz
 
 1. **Sender Authentication** - Domain reputation, email spoofing, sender legitimacy
 2. **Content Analysis** - Social engineering tactics, urgency manipulation, suspicious language
-3. **Technical Indicators** - Malicious URLs, link disguising, domain age, SSL certificates
+3. **Technical Indicators** - Malicious URLs, link disguising
 4. **Structural Patterns** - Email formatting, header anomalies, attachment risks
 
 ## 💡 How To Use
@@ -39,19 +39,17 @@ An advanced AI-powered tool to detect phishing emails with 95%+ accuracy. Analyz
 
 ## 🧠 Powered By
 
-- **Google Gemini 2.0 AI** - State-of-the-art language model
+- **Google Gemini 3 Flash AI** - State-of-the-art language model
 - **Google Cloud Run** - Serverless deployment for scalability
 - **Advanced NLP** - Natural language processing for pattern recognition
 - **Real-time Analysis** - Instant threat intelligence
-- **Zero-retention Architecture** - Privacy-first design
 
 ## 🔐 Privacy & Security
 
-- ✅ No data storage or logging
-- ✅ No user tracking or cookies
-- ✅ No third-party data sharing
-- ✅ GDPR and CCPA compliant
-- ✅ Anonymous analysis
+- ✅ Detectamail does not save your email
+- Emails are sent to Google Gemini for analysis, and Google may review them
+- Remove personal info before you paste an email
+- ✅ No sign-up needed
 - ✅ Secure, encrypted connections
 
 ## 🎯 Use Cases
@@ -68,21 +66,20 @@ Detectamail achieves 95%+ accuracy through:
 - Multi-factor threat analysis
 - Pattern recognition across multiple indicators
 - Contextual understanding of social engineering
-- Real-time domain reputation checks
 - Behavioral analysis of sender patterns
 
 ## 🚀 Technology Stack
 
-- **AI Model:** Google Gemini 2.0 Flash/Pro
+- **AI Model:** Google Gemini 3 Flash (preview)
 - **Platform:** Google AI Studio
 - **Deployment:** Google Cloud Run
 - **Hosting:** GitHub Pages (redirect layer)
-- **Frontend:** HTML5, CSS3, JavaScript
+- **Frontend:** React, TypeScript, Vite
 - **Design:** Responsive, mobile-first approach
 
 ## 🏗️ Architecture
 
-User Request ↓ GitHub Pages (https://ibrahimhamod.github.io/detectamail/) ↓ Redirect to Cloud Run ↓ Google Cloud Run (https://detectamail-9116910396.us-west1.run.app/) ↓ Google Gemini 2.0 AI ↓ Threat Analysis Response
+User Request ↓ GitHub Pages (https://ibrahimhamod.github.io/detectamail/) ↓ Redirect to Cloud Run ↓ Google Cloud Run (https://detectamail-9116910396.us-west1.run.app/) ↓ Google Gemini 3 Flash AI ↓ Threat Analysis Response
 
 
 ## 📈 Project Status
@@ -91,7 +88,6 @@ User Request ↓ GitHub Pages (https://ibrahimhamod.github.io/detectamail/) ↓ 
 - Fully functional phishing detection
 - Cloud-deployed on Google Cloud Run
 - Professional GitHub Pages frontend
-- Optimized performance (<5 second analysis)
 - Professional UI/UX
 - Mobile-responsive design
 - Ready for real-world use
@@ -119,7 +115,7 @@ Found a bug or have a suggestion? Feel free to:
 
 ## ⚖️ License
 
-This project is open-source and available for educational and personal use.
+The app source code is private. All rights reserved.
 
 ## ⚠️ Disclaimer
 
@@ -135,7 +131,7 @@ Detectamail provides AI-powered guidance for educational purposes. Always verify
 
 ---
 
-**Last Updated:** December 10, 2024  
+**Last Updated:** December 22, 2026
 **Version:** 1.0.0  
 **Status:** 🟢 Active & Maintained  
 **Deployment:** Google Cloud Run
